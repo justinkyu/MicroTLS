@@ -22,4 +22,5 @@ classifiers = [
 microtls = "microtls.cli:main"
 
 [tool.setuptools]
+license-files = []
 packages = ["microtls"]
